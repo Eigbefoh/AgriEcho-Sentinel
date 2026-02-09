@@ -17,7 +17,7 @@ class TreatmentStrategyModel:
         import json
 
         response = client.models.generate_content(
-            model="gemini-3-flash-preview", 
+            model="gemini-2.5-flash", 
             contents=["""You are an AI Treatment Strategy engine.
         
         You will receive a single block of text describing a situation related to

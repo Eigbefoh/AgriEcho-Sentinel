@@ -12,7 +12,7 @@ gen_model = {}
 
 @asynccontextmanager
 async def startup_lifespan(app: FastAPI):
-    image_analysis_model = ImageAnalysisModel(model_name="gemini-3-flash-preview")
+    image_analysis_model = ImageAnalysisModel(model_name="gemini-2.5-flash")
     treatment_strategy_model = TreatmentStrategyModel()
     gen_model['image_analysis_model'] = image_analysis_model
     gen_model['treatment_strategy_model'] = treatment_strategy_model
